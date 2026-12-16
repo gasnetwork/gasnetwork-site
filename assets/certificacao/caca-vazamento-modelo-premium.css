@@ -1,0 +1,68 @@
+/* Modelo editorial premium — piloto Interlagos. */
+.cv-premium-model{background:#f4f8fb;color:#123248}
+.cv-premium-model .cv-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(64px,9vw,116px) 0;background:#062f45}
+.cv-premium-model .cv-hero::before{content:"";position:absolute;inset:0 0 0 49%;z-index:-2;background:linear-gradient(90deg,#062f45 0%,rgba(6,47,69,.32) 32%,rgba(6,47,69,.08) 100%),url('/assets/visual-2026/gn-geofone-sensor-no-piso-1200.webp') center/cover no-repeat}
+.cv-premium-model .cv-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#062f45 0%,#062f45 43%,rgba(6,47,69,.78) 59%,rgba(6,47,69,.2) 100%)}
+.cv-premium-model .cv-hero .cv-wrap{position:relative;margin-inline:auto}
+.cv-premium-model .cv-hero .cv-wrap::after{content:"Diagnóstico instrumental • equipe técnica • atendimento emergencial";display:block;width:fit-content;max-width:670px;margin-top:26px;padding:12px 16px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:rgba(255,255,255,.08);color:#dff6ff;font-size:.82rem;font-weight:800;letter-spacing:.035em;text-transform:uppercase;backdrop-filter:blur(8px)}
+.cv-premium-model .cv-hero h1{max-width:820px;font-size:clamp(3rem,6.5vw,6.25rem);line-height:.95;letter-spacing:-.055em;text-wrap:balance}
+.cv-premium-model .cv-hero .cv-lead{max-width:700px;margin-top:24px;color:#e4f2f7;font-size:clamp(1.05rem,1.7vw,1.28rem);line-height:1.72}
+.cv-premium-model .cv-actions{gap:12px;margin-top:28px}
+.cv-premium-model .cv-button{min-height:54px;padding:15px 23px;border-radius:13px;box-shadow:0 12px 26px rgba(0,34,52,.18)}
+.cv-premium-model .cv-main{display:block;padding-top:0;padding-bottom:88px}
+.cv-premium-model .cv-quick-nav{position:sticky;top:10px;z-index:40;margin:-27px 0 48px;padding:10px;border:1px solid rgba(10,116,157,.14);border-radius:18px;background:rgba(255,255,255,.94);box-shadow:0 18px 48px rgba(11,58,91,.13);backdrop-filter:blur(14px)}
+.cv-premium-model .cv-quick-nav a{padding:12px 16px;border-radius:11px;color:#16435f;font-size:.9rem;font-weight:800;transition:background .18s ease,color .18s ease,transform .18s ease}
+.cv-premium-model .cv-quick-nav a:hover{background:#e6f4f9;color:#0878a8;transform:translateY(-1px)}
+.cv-premium-model .cv-main>section{margin-block:38px;padding:clamp(28px,4.5vw,54px);border:1px solid #dce9f0;border-radius:24px;background:#fff;box-shadow:0 14px 44px rgba(18,55,78,.07)}
+.cv-premium-model .cv-main>section>h2{max-width:940px;margin-bottom:20px;color:#073c5b;font-size:clamp(2rem,4.2vw,3.7rem);line-height:1.03;letter-spacing:-.04em;text-wrap:balance}
+.cv-premium-model .cv-main>section>p{max-width:940px;color:#38566a;font-size:1.04rem;line-height:1.78}
+.cv-premium-model .cv-kicker{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;color:#0784b7;font-size:.78rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.cv-premium-model .cv-kicker::before{content:"";width:24px;height:2px;border-radius:4px;background:#0aa2cf}
+.cv-premium-model .cv-proof{background:linear-gradient(145deg,#fff 0%,#eff8fc 100%)!important}
+.cv-premium-model .cv-proof-grid{gap:16px;margin-top:28px}
+.cv-premium-model .cv-proof-grid article{min-height:220px;padding:26px;border:1px solid #d8eaf2;border-radius:17px;background:#fff;box-shadow:0 10px 24px rgba(12,61,86,.06)}
+.cv-premium-model .cv-proof-grid strong{display:block;margin-bottom:12px;color:#073c5b;font-size:1.16rem}
+.cv-premium-model .cv-map-link{display:inline-flex;min-height:50px;align-items:center;padding:12px 18px;border-radius:12px;background:#0789bd;color:#fff!important;font-weight:850;text-decoration:none;box-shadow:0 10px 24px rgba(7,137,189,.2)}
+.cv-premium-model .cv-faq-highlight{border-color:#cce8f2!important;background:linear-gradient(145deg,#f8fdff,#edf8fc)!important}
+.cv-premium-model details{border:1px solid #d7e7ee!important;border-radius:15px!important;background:#fff!important;box-shadow:none!important}
+.cv-premium-model summary{padding:19px 20px!important;color:#113e59;font-weight:800}
+.cv-premium-model details p{padding:0 20px 20px!important;color:#456276;line-height:1.72}
+.cv-premium-model .cv-alert{position:relative;padding-left:76px!important;border:0!important;background:linear-gradient(135deg,#fff3db,#fff9ee)!important;color:#674812!important;box-shadow:0 12px 34px rgba(141,91,0,.09)!important}
+.cv-premium-model .cv-alert::before{content:"!";position:absolute;left:28px;top:50%;display:grid;width:34px;height:34px;translate:0 -50%;place-items:center;border-radius:50%;background:#f0a100;color:#fff;font-weight:950}
+.cv-premium-model #procedimento{border-color:#b9ddea;background:linear-gradient(140deg,#073c5b,#075f7d)!important;color:#fff}
+.cv-premium-model #procedimento h2,.cv-premium-model #procedimento p,.cv-premium-model #procedimento a{color:#fff!important}
+.cv-premium-model #procedimento .cv-kicker{color:#85dffb}
+.cv-premium-model #procedimento,.cv-premium-model #faq-destaque,.cv-premium-model .cv-main>section:has(>.cv-cards):not(#normas){position:relative;isolation:isolate;overflow:hidden}
+.cv-premium-model #procedimento>* ,.cv-premium-model #faq-destaque>* ,.cv-premium-model .cv-main>section:has(>.cv-cards):not(#normas)>*{position:relative;z-index:1}
+.cv-premium-model #procedimento{padding-right:clamp(230px,29vw,360px)}
+.cv-premium-model #procedimento::after,.cv-premium-model #faq-destaque::after,.cv-premium-model .cv-main>section:has(>.cv-cards):not(#normas)::after{content:"";position:absolute;z-index:0;right:12px;bottom:-18px;width:clamp(190px,25vw,310px);aspect-ratio:1;background:center bottom/contain no-repeat;pointer-events:none}
+.cv-premium-model #procedimento::after{background-image:url('/assets/mascotes/05-mascote-gas-network-detector-de-gas.png');opacity:.34;filter:drop-shadow(0 16px 22px rgba(0,20,31,.2))}
+.cv-premium-model #faq-destaque{padding-right:clamp(210px,26vw,320px)}
+.cv-premium-model #faq-destaque::after{background-image:url('/assets/mascotes/29-mascote-gas-network-orientacao-seguranca.png');opacity:.14}
+.cv-premium-model .cv-main>section:has(>.cv-cards):not(#normas){padding-right:clamp(210px,25vw,310px)}
+.cv-premium-model .cv-main>section:has(>.cv-cards):not(#normas)::after{background-image:url('/assets/mascotes/10-mascote-gas-network-apresentando.png');opacity:.11}
+.cv-premium-model #fotos{padding-inline:clamp(20px,3vw,38px)}
+.cv-premium-model .cv-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cv-premium-model .cv-photos figure{overflow:hidden;border:1px solid #d9e7ed;border-radius:18px;background:#f8fbfc;box-shadow:0 12px 28px rgba(13,58,83,.08)}
+.cv-premium-model .cv-photos figure:first-child{grid-column:1/-1}
+.cv-premium-model .cv-photos img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
+.cv-premium-model .cv-photos figure:hover img{transform:scale(1.018)}
+.cv-premium-model .cv-photos figcaption{padding:18px 20px;color:#3c5a6c;font-size:.94rem;line-height:1.58}
+.cv-premium-model [data-regional-depth]{position:relative;overflow:hidden;padding-left:clamp(30px,5.5vw,72px)!important}
+.cv-premium-model [data-regional-depth]::before{content:"";position:absolute;inset:0 auto 0 0;width:7px;background:linear-gradient(#07a1ce,#095f86)}
+.cv-premium-model [data-regional-depth]:nth-of-type(even){background:linear-gradient(145deg,#fff,#f2f8fb)!important}
+.cv-premium-model [data-regional-depth] h2{font-size:clamp(1.8rem,3.25vw,2.8rem)!important}
+.cv-premium-model [data-regional-depth] p+p{margin-top:14px}
+.cv-premium-model .cv-cards{gap:16px}
+.cv-premium-model .cv-card,.cv-premium-model .cv-norm,.cv-premium-model .cv-review{padding:24px;border:1px solid #d8e7ee;border-radius:17px;background:#fff;box-shadow:0 9px 24px rgba(12,60,84,.055);transition:translate .18s ease,box-shadow .18s ease}
+.cv-premium-model .cv-card:hover,.cv-premium-model .cv-norm:hover{translate:0 -3px;box-shadow:0 16px 30px rgba(12,60,84,.1)}
+.cv-premium-model .cv-card h3,.cv-premium-model .cv-norm h3{margin-bottom:12px;font-size:1.2rem;line-height:1.25}
+.cv-premium-model .cv-card p,.cv-premium-model .cv-norm p{color:#496679;font-size:.96rem;line-height:1.67}
+.cv-premium-model #normas{background:linear-gradient(145deg,#f5fbfd,#fff)!important}
+.cv-premium-model #regioes .cv-related{gap:10px}
+.cv-premium-model #regioes .cv-related a{padding:13px 15px;border:1px solid #d5e7ee;border-radius:12px;background:#f7fbfd;color:#0b628a;font-weight:750;text-decoration:none}
+.cv-premium-model .cv-footer-cta{overflow:hidden;border:0!important;background:linear-gradient(135deg,#063c59,#087aa1)!important;color:#fff;text-align:left}
+.cv-premium-model .cv-footer-cta h2,.cv-premium-model .cv-footer-cta p{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;text-shadow:none!important}
+.cv-premium-model .gn-leak-video{border-radius:26px!important;box-shadow:0 22px 56px rgba(0,35,52,.2)!important}
+@media(min-width:861px){.cv-premium-model .cv-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cv-premium-model #normas .cv-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.cv-premium-model .cv-hero{padding:54px 0 72px}.cv-premium-model .cv-hero::before{inset:0;opacity:.32}.cv-premium-model .cv-hero::after{background:linear-gradient(180deg,rgba(6,47,69,.8),#062f45 82%)}.cv-premium-model .cv-hero h1{font-size:clamp(2.6rem,13vw,4.4rem)}.cv-premium-model .cv-hero .cv-wrap::after{font-size:.7rem;line-height:1.5}.cv-premium-model .cv-main{padding-inline:14px}.cv-premium-model .cv-quick-nav{top:6px;margin-inline:-6px;overflow-x:auto;flex-wrap:nowrap;justify-content:flex-start}.cv-premium-model .cv-quick-nav a{flex:0 0 auto}.cv-premium-model .cv-main>section{margin-block:22px;padding:26px 20px;border-radius:19px}.cv-premium-model .cv-main>section>h2{font-size:clamp(1.8rem,9vw,2.7rem)}.cv-premium-model .cv-photos{grid-template-columns:1fr}.cv-premium-model .cv-photos figure:first-child{grid-column:auto}.cv-premium-model .cv-alert{padding-left:62px!important}.cv-premium-model .cv-alert::before{left:18px}.cv-premium-model [data-regional-depth]{padding-left:28px!important}.cv-premium-model [data-regional-depth]::before{width:5px}.cv-premium-model #procedimento,.cv-premium-model #faq-destaque,.cv-premium-model .cv-main>section:has(>.cv-cards):not(#normas){padding-right:20px;padding-bottom:150px}.cv-premium-model #procedimento::after,.cv-premium-model #faq-destaque::after,.cv-premium-model .cv-main>section:has(>.cv-cards):not(#normas)::after{right:6px;bottom:0;width:145px}.cv-premium-model #procedimento::after{opacity:.3}.cv-premium-model #faq-destaque::after,.cv-premium-model .cv-main>section:has(>.cv-cards):not(#normas)::after{opacity:.16}}

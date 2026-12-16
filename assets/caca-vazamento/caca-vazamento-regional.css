@@ -1,0 +1,32 @@
+:root{--cv-blue:#073a5b;--cv-cyan:#0789bd;--cv-ink:#112b3a;--cv-soft:#eef7fb;--cv-line:#cce0ea;--cv-white:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--cv-ink);font:16px/1.65 Arial,sans-serif;background:#fff}
+.cv-wrap{width:min(1180px,calc(100% - 32px));margin:auto}
+.cv-hero{background:linear-gradient(135deg,#041f31,#075276);color:#fff;padding:76px 0}
+.cv-kicker{display:inline-block;text-transform:uppercase;letter-spacing:.09em;font-size:.82rem;font-weight:800;color:#7dd8ff}
+.cv-hero h1{font-size:clamp(2.35rem,6vw,5.5rem);line-height:1.02;margin:.35em 0;color:#fff!important}
+.cv-hero .cv-lead{color:#fff!important}
+.cv-lead{font-size:1.18rem;max-width:850px}
+.cv-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.cv-button{padding:14px 22px;border-radius:10px;text-decoration:none;font-weight:800;background:#08a1d7;color:#fff}
+.cv-button.secondary{background:#fff;color:#073a5b}
+.cv-main{padding:56px 0}
+.cv-main section{margin:0 0 64px}
+.cv-main h2{font-size:clamp(1.65rem,3vw,2.6rem);line-height:1.15;color:#073a5b}
+.cv-main h3{color:#075276}
+.cv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.cv-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cv-card,.cv-norm,.cv-review{border:1px solid var(--cv-line);border-radius:16px;padding:22px;background:#fff;box-shadow:0 10px 30px rgba(7,58,91,.07)}
+.cv-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.cv-photos figure{margin:0;border-radius:16px;overflow:hidden;background:#eaf4f8}
+.cv-photos img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.cv-photos figcaption{padding:14px 16px}
+.cv-related{display:flex;flex-wrap:wrap;gap:9px}
+.cv-related a{border:1px solid var(--cv-line);border-radius:999px;padding:8px 12px;text-decoration:none;color:#075276;background:#fff}
+.cv-faq details{border-bottom:1px solid var(--cv-line);padding:16px 0}
+.cv-faq summary{font-weight:800;cursor:pointer}
+.cv-alert{background:#fff5dc;border-left:6px solid #f2a800;padding:20px;border-radius:12px}
+.cv-source{font-size:.9rem;color:#486675}
+.cv-footer-cta{background:#073a5b;color:#fff;padding:40px;border-radius:20px}
+.cv-footer-cta h2{color:#fff}
+@media(max-width:760px){.cv-grid,.cv-cards,.cv-photos{grid-template-columns:1fr}.cv-hero{padding:48px 0}}
